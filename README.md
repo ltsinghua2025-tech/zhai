@@ -8,15 +8,15 @@ ZHAI 可以批量排版 Word、公文套红、合并 Excel 和处理 PDF。经�
 
 ## 下载与安装
 
-评委请打开下载说明，按电脑系统选择安装包。银河麒麟和 Mac 评委版均已配置天翼，安装后即可使用联网文件 Agent。Windows 轻量版在本机离线处理文件。[国内入口（腾讯文档）](https://docs.qq.com/doc/DYktkWlJXZklUTEdZ) · [GitHub 下载页](https://ltsinghua2025-tech.github.io/zhai/download/)
+评委请打开下载说明，按电脑系统选择安装包。银河麒麟评委版已配置天翼。Mac 融合版的联网对话和能力设计需要自行配置模型。Windows 轻量版在本机离线处理文件。[国内入口（腾讯文档）](https://docs.qq.com/doc/DYktkWlJXZklUTEdZ) · [GitHub 下载页](https://ltsinghua2025-tech.github.io/zhai/download/)
 
 | 系统 | 适用范围 | 安装包 |
 | --- | --- | --- |
 | 银河麒麟 · 推荐版 | V10 SP1，ARM64 | 0.29.0-2 评委 ZIP。完整解压，在含有 `安装.sh` 的文件夹打开终端，执行 `bash 安装.sh`。 |
-| Mac · 测试版 | Apple 芯片（M 系列），macOS 13 或更新 | 0.29.0 评委 DMG。打开后将 `zhai.app` 拖入「应用程序」，首次启动会自动配置天翼。 |
+| Mac · [ZHAI 融合版 1.2](https://github.com/ltsinghua2025-tech/zhai/releases/tag/v1.2.0-macos) | Apple 芯片（M 系列），macOS 14 或更新 | 下载 ZIP，退出旧融合版，解压后将 `ZHAI 融合版.app` 拖入「应用程序」。 |
 | Windows · 离线工具测试版 | Windows 10 / 11，x64 | 0.29.1 轻量版。运行 EXE，打开「离线工具」，选择工具并添加文件。已装 WebView2 的电脑可断网安装，缺少时安装器会联网补齐。 |
 
-Mac 测试版使用本地签名。首次打开若提示无法验证开发者，可在「系统设置 → 隐私与安全性」选择「仍要打开」。GitHub 另有自行配置模型的通用版和校验值。[Mac 0.29.0 测试版发行说明](https://github.com/ltsinghua2025-tech/zhai/releases/tag/v0.29.0-macos-beta)
+Mac 融合版可以将本机已发布的自建离线 Python 能力组合起来，一次选择原件，只交付最后一步成果。应用使用本地签名，未经 Apple 公证。安装前请核对发行页提供的 SHA-256 摘要。本次发布提供 Mac 融合版安装包，仓库中的构建说明仍用于独立版。[旧版 Mac 0.29.0](https://github.com/ltsinghua2025-tech/zhai/releases/tag/v0.29.0-macos-beta)
 
 麒麟版安装与功能测试在 Ubuntu 20.04 ARM64 对照环境完成。需要手动安装 DEB 时，可执行 `sudo apt install ./zhai_0.29.0-2_arm64.deb`，安装或升级 OCR 时在同一命令中加入 `./zhai-ocr_0.29.0-2_arm64.deb`。[银河麒麟 0.29.0-2 发行说明与校验值](https://github.com/ltsinghua2025-tech/zhai/releases/tag/v0.29.0-2-linux)
 
